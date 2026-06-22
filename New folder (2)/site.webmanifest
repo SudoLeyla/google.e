@@ -1,0 +1,57 @@
+{
+  "name": "Sirikwa Hotel — Eldoret",
+  "short_name": "Sirikwa Hotel",
+  "description": "Luxury hotel in Eldoret, Kenya. Accommodation, dining, conferences, weddings & events.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0F3D2E",
+  "theme_color": "#0F3D2E",
+  "lang": "en-KE",
+  "categories": ["travel", "business", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Book a Room",
+      "short_name": "Book Now",
+      "url": "/#booking",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Call Reception",
+      "short_name": "Call",
+      "url": "tel:+254728680000"
+    },
+    {
+      "name": "Conference Inquiry",
+      "short_name": "Conferences",
+      "url": "/#conferences"
+    }
+  ]
+}

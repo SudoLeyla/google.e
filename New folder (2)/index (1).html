@@ -1,0 +1,1382 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" class="no-js">
+<head>
+  <script>
+    // Critical: add 'js' class IMMEDIATELY so CSS reveal animations can hide content.
+    // Without this, if JS fails, .reveal elements stay at opacity:0 forever.
+    document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0F3D2E" />
+  <meta name="format-detection" content="telephone=yes" />
+
+  <!-- Primary SEO -->
+  <title>Sirikwa Hotel Eldoret | Luxury 4-Star Hotel, Conferences, Weddings & Dining</title>
+  <meta name="description" content="Sirikwa Hotel on Elgeyo Road, Eldoret — Kenya's premier 4-star luxury hotel. Book accommodation from Ksh 20,984. Fine dining at Sitatunga Restaurant, conference venues for 300+, wedding gardens, swimming pool & spa. Best hotel in Eldoret." />
+  <meta name="keywords" content="best hotel in Eldoret, luxury hotel Eldoret, conference venue Eldoret, wedding venue Eldoret, accommodation Eldoret, Sirikwa Hotel, Eldoret Kenya hotel, business hotel Eldoret, Sitatunga Restaurant, hotel near Eldoret airport" />
+  <meta name="author" content="Sirikwa Hotel Ltd" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="googlebot" content="index, follow" />
+  <link rel="canonical" href="https://www.sirikwahotel.com/" />
+
+  <!-- Geo SEO -->
+  <meta name="geo.region" content="KE-30" />
+  <meta name="geo.placename" content="Eldoret" />
+  <meta name="geo.position" content="0.5143;35.2698" />
+  <meta name="ICBM" content="0.5143, 35.2698" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Sirikwa Hotel" />
+  <meta property="og:title" content="Sirikwa Hotel Eldoret | Luxury 4-Star Hotel in Kenya" />
+  <meta property="og:description" content="Experience timeless hospitality in Eldoret. Luxury rooms, fine dining, conferences, weddings & unforgettable events. Book from Ksh 20,984." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1200&q=80" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Sirikwa Hotel exterior view at dusk" />
+  <meta property="og:url" content="https://www.sirikwahotel.com" />
+  <meta property="og:locale" content="en_KE" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@sirikwahotel" />
+  <meta name="twitter:creator" content="@sirikwahotel" />
+  <meta name="twitter:title" content="Sirikwa Hotel Eldoret | Luxury 4-Star Hotel in Kenya" />
+  <meta name="twitter:description" content="Experience timeless hospitality in Eldoret. Luxury rooms, fine dining, conferences, weddings." />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1200&q=80" />
+  <meta name="twitter:image:alt" content="Sirikwa Hotel" />
+
+  <!-- PWA / Mobile -->
+  <link rel="manifest" href="site.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="icons/icon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png" />
+  <link rel="apple-touch-icon" sizes="192x192" href="icons/icon-192.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Sirikwa" />
+  <meta name="mobile-web-app-capable" content="yes" />
+
+  <!-- Performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link rel="dns-prefetch" href="https://www.google.com" />
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1920&q=80" fetchpriority="high" />
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" /></noscript>
+
+  <!-- EmailJS SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+
+  <!-- Site styles -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Config (must load before script.js) -->
+  <script src="config.js" defer></script>
+
+  <!-- Structured Data: Hotel -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Hotel",
+    "name": "Sirikwa Hotel",
+    "description": "Luxury 4-star hotel in Eldoret offering accommodation, dining, conferences, weddings and events.",
+    "url": "https://www.sirikwahotel.com",
+    "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1200&q=80",
+    "logo": "https://www.sirikwahotel.com/icons/icon-512.png",
+    "priceRange": "KES 20,984 - 95,000",
+    "starRating": { "@type": "Rating", "ratingValue": "4" },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.2",
+      "reviewCount": "1247",
+      "bestRating": "5",
+      "worstRating": "1"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Elgeyo Road",
+      "addressLocality": "Eldoret",
+      "addressRegion": "Uasin Gishu County",
+      "postalCode": "30100",
+      "addressCountry": "KE"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 0.5143,
+      "longitude": 35.2698
+    },
+    "telephone": "+254728680000",
+    "email": "reservations@sirikwahotel.com",
+    "checkinTime": "14:00",
+    "checkoutTime": "10:00",
+    "currenciesAccepted": "KES, USD",
+    "paymentAccepted": "Cash, Credit Card, M-Pesa",
+    "amenityFeature": [
+      { "@type": "LocationFeatureSpecification", "name": "Free WiFi", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Swimming Pool", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Fitness Centre", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Restaurant", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Bar", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Parking", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Room Service", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Conference Facilities", "value": true }
+    ],
+    "containsPlace": [
+      { "@type": "Restaurant", "name": "Sitatunga Restaurant", "servesCuisine": ["African", "International", "Kenyan"] }
+    ]
+  }
+  </script>
+
+  <!-- Structured Data: Local Business -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LodgingBusiness",
+    "name": "Sirikwa Hotel",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Elgeyo Road",
+      "addressLocality": "Eldoret",
+      "addressCountry": "KE"
+    },
+    "telephone": "+254728680000",
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "00:00",
+      "closes": "23:59"
+    },
+    "priceRange": "KES 20,984+"
+  }
+  </script>
+
+  <!-- Structured Data: Breadcrumb -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.sirikwahotel.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Rooms", "item": "https://www.sirikwahotel.com/#rooms" },
+      { "@type": "ListItem", "position": 3, "name": "Dining", "item": "https://www.sirikwahotel.com/#dining" },
+      { "@type": "ListItem", "position": 4, "name": "Conferences", "item": "https://www.sirikwahotel.com/#conferences" },
+      { "@type": "ListItem", "position": 5, "name": "Weddings", "item": "https://www.sirikwahotel.com/#weddings" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Skip link for accessibility -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- Page Loader -->
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <div class="loader-content">
+      <div class="loader-logo">SIRIKWA</div>
+      <div class="loader-bar" role="progressbar" aria-label="Loading"><span></span></div>
+      <div class="loader-text">Preparing timeless hospitality...</div>
+    </div>
+  </div>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#home" class="logo" aria-label="Sirikwa Hotel Home">
+        <span class="logo-mark" aria-hidden="true"><i class="fas fa-mountain"></i></span>
+        <span class="logo-text">
+          <span class="logo-name">SIRIKWA</span>
+          <span class="logo-tag">HOTEL · ELDORET</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Primary navigation">
+        <button class="nav-close" id="navClose" aria-label="Close menu"><i class="fas fa-times" aria-hidden="true"></i></button>
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#rooms" class="nav-link">Rooms &amp; Suites</a></li>
+          <li><a href="#dining" class="nav-link">Dining</a></li>
+          <li><a href="#conferences" class="nav-link">Meetings</a></li>
+          <li><a href="#weddings" class="nav-link">Weddings</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#awards" class="nav-link">Awards</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <i class="fas fa-moon" aria-hidden="true"></i>
+        </button>
+        <a href="tel:+254728680000" class="header-phone" aria-label="Call us at +254 728 680 000">
+          <i class="fas fa-phone" aria-hidden="true"></i>
+        </a>
+        <button class="btn btn-gold btn-book" data-open-booking="any">Book Now</button>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero" id="home" aria-label="Welcome to Sirikwa Hotel">
+      <div class="hero-media">
+        <div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1920&q=80');"></div>
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="hero-content container">
+        <div class="hero-text">
+          <span class="hero-eyebrow reveal">★ ★ ★ ★ &nbsp;Luxury Hotel in Eldoret, Kenya</span>
+          <h1 class="hero-title reveal" data-delay="1">
+            Experience <span class="text-gold">Timeless Hospitality</span> in Eldoret
+          </h1>
+          <p class="hero-sub reveal" data-delay="2">
+            Luxury accommodation, fine dining at Sitatunga Restaurant, world-class conference facilities, weddings and unforgettable experiences — set in the heart of Kenya's Rift Valley.
+          </p>
+
+          <ul class="hero-features reveal" data-delay="3">
+            <li><i class="fas fa-bed" aria-hidden="true"></i> Luxury Rooms</li>
+            <li><i class="fas fa-briefcase" aria-hidden="true"></i> Conference Facilities</li>
+            <li><i class="fas fa-swimming-pool" aria-hidden="true"></i> Swimming Pool</li>
+            <li><i class="fas fa-utensils" aria-hidden="true"></i> Fine Dining</li>
+          </ul>
+
+          <div class="hero-cta reveal" data-delay="4">
+            <button class="btn btn-gold btn-lg" data-open-booking="any">
+              <i class="fas fa-calendar-check" aria-hidden="true"></i> Reserve Your Stay
+            </button>
+            <a href="#rooms" class="btn btn-ghost btn-lg">Explore Rooms</a>
+          </div>
+
+          <div class="hero-trust reveal" data-delay="5">
+            <div class="hero-trust-item">
+              <strong>4.2</strong>
+              <span>Guest Rating</span>
+            </div>
+            <div class="hero-trust-divider"></div>
+            <div class="hero-trust-item">
+              <strong>40+</strong>
+              <span>Years Heritage</span>
+            </div>
+            <div class="hero-trust-divider"></div>
+            <div class="hero-trust-item">
+              <strong>10,000+</strong>
+              <span>Happy Guests</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#booking" class="scroll-indicator" aria-label="Scroll down to booking">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- Quick Booking Widget -->
+    <section class="booking-section" id="booking" aria-label="Quick booking">
+      <div class="container">
+        <form class="booking-widget glass" id="quickBookingForm" novalidate>
+          <div class="booking-header">
+            <h3><i class="fas fa-calendar-check" aria-hidden="true"></i> Check Availability</h3>
+            <span class="booking-tag">Best Rate Guaranteed</span>
+          </div>
+          <div class="booking-grid">
+            <div class="booking-field">
+              <label for="checkIn"><i class="fas fa-sign-in-alt" aria-hidden="true"></i> Check In</label>
+              <input type="date" id="checkIn" name="checkIn" required aria-required="true" />
+            </div>
+            <div class="booking-field">
+              <label for="checkOut"><i class="fas fa-sign-out-alt" aria-hidden="true"></i> Check Out</label>
+              <input type="date" id="checkOut" name="checkOut" required aria-required="true" />
+            </div>
+            <div class="booking-field">
+              <label for="guests"><i class="fas fa-users" aria-hidden="true"></i> Guests</label>
+              <select id="guests" name="guests">
+                <option>1 Guest</option>
+                <option selected>2 Guests</option>
+                <option>3 Guests</option>
+                <option>4 Guests</option>
+                <option>5+ Guests</option>
+              </select>
+            </div>
+            <div class="booking-field">
+              <label for="roomType"><i class="fas fa-door-open" aria-hidden="true"></i> Room Type</label>
+              <select id="roomType" name="roomType">
+                <option value="">Any Room</option>
+                <option value="standard">Standard Room — Ksh 20,984</option>
+                <option value="deluxe">Deluxe Room — Ksh 28,500</option>
+                <option value="executive">Executive Suite — Ksh 42,000</option>
+                <option value="family">Family Suite — Ksh 55,000</option>
+                <option value="presidential">Presidential Suite — Ksh 95,000</option>
+              </select>
+            </div>
+            <div class="booking-field booking-submit">
+              <button type="submit" class="btn btn-gold btn-block">
+                <i class="fas fa-search" aria-hidden="true"></i> Check Availability
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats" id="stats" aria-label="Hotel statistics">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card reveal">
+            <div class="stat-icon" aria-hidden="true"><i class="fas fa-bed"></i></div>
+            <div class="stat-number" data-target="105" data-suffix="+">0</div>
+            <div class="stat-label">Rooms &amp; Suites</div>
+          </div>
+          <div class="stat-card reveal" data-delay="1">
+            <div class="stat-icon" aria-hidden="true"><i class="fas fa-history"></i></div>
+            <div class="stat-number" data-target="40" data-suffix="+">0</div>
+            <div class="stat-label">Years of Heritage</div>
+          </div>
+          <div class="stat-card reveal" data-delay="2">
+            <div class="stat-icon" aria-hidden="true"><i class="fas fa-glass-cheers"></i></div>
+            <div class="stat-number" data-target="500" data-suffix="+">0</div>
+            <div class="stat-label">Events Hosted</div>
+          </div>
+          <div class="stat-card reveal" data-delay="3">
+            <div class="stat-icon" aria-hidden="true"><i class="fas fa-smile"></i></div>
+            <div class="stat-number" data-target="10000" data-suffix="+">0</div>
+            <div class="stat-label">Happy Guests</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about section" id="about" aria-label="About Sirikwa Hotel">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-images reveal">
+            <div class="about-img-main">
+              <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&q=80" alt="Sirikwa Hotel exterior view on Elgeyo Road, Eldoret" loading="lazy" width="800" height="600" />
+            </div>
+            <div class="about-img-secondary">
+              <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=600&q=80" alt="Sirikwa Hotel lobby interior" loading="lazy" width="600" height="450" />
+            </div>
+            <div class="about-badge">
+              <div class="about-badge-num">4.2</div>
+              <div class="about-badge-stars" aria-label="4 out of 5 stars">★ ★ ★ ★</div>
+              <div class="about-badge-text">Visitor Rating</div>
+            </div>
+          </div>
+
+          <div class="about-content reveal" data-delay="1">
+            <span class="section-eyebrow">About Sirikwa Hotel</span>
+            <h2 class="section-title">A Legacy of <span class="text-gold">Elegant Hospitality</span> in Eldoret</h2>
+            <p class="section-lead">
+              Set in a residential and commercial neighbourhood on Elgeyo Road, Sirikwa Hotel is a refined escape just five minutes' walk from Rift Valley Railways Eldoret, four kilometres from Eldoret Nature &amp; Culture Centre, and 18 kilometres from the spectacular Koromosho Falls.
+            </p>
+            <p>
+              For over four decades, Sirikwa Hotel has been a home away from home for business travellers, families, and dignitaries visiting the North Rift region. Our blend of modern African luxury and warm Kenyan hospitality creates an atmosphere where every guest feels genuinely welcomed — whether they are here for a single night or an extended stay.
+            </p>
+            <p>
+              Named after the ancient Sirikwa people who once inhabited the highlands of Kenya, our hotel honours the rich heritage of the Rift Valley while providing every modern comfort expected of a 4-star international hotel. From our attentive concierge team to our award-winning Sitatunga Restaurant, every detail is crafted to make your stay memorable.
+            </p>
+
+            <div class="about-highlights">
+              <div class="about-highlight">
+                <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                <div>
+                  <h4>Central Eldoret Location</h4>
+                  <p>Walking distance to business district, transport hubs &amp; attractions.</p>
+                </div>
+              </div>
+              <div class="about-highlight">
+                <i class="fas fa-briefcase" aria-hidden="true"></i>
+                <div>
+                  <h4>Business Convenience</h4>
+                  <p>High-speed WiFi, executive lounges &amp; modern meeting facilities.</p>
+                </div>
+              </div>
+              <div class="about-highlight">
+                <i class="fas fa-heart" aria-hidden="true"></i>
+                <div>
+                  <h4>Family Hospitality</h4>
+                  <p>Spacious family suites, kid-friendly menus &amp; garden play areas.</p>
+                </div>
+              </div>
+              <div class="about-highlight">
+                <i class="fas fa-crown" aria-hidden="true"></i>
+                <div>
+                  <h4>Luxury Accommodation</h4>
+                  <p>Five distinct room categories from Standard to Presidential Suite.</p>
+                </div>
+              </div>
+            </div>
+
+            <a href="#rooms" class="btn btn-outline-gold">Discover Our Rooms</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rooms & Suites -->
+    <section class="rooms section section-cream" id="rooms" aria-label="Rooms and Suites">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">Accommodation</span>
+          <h2 class="section-title">Rooms &amp; <span class="text-gold">Suites</span></h2>
+          <p class="section-lead">Each of our 105 rooms is designed for restful comfort — blending contemporary African aesthetics with the practical needs of modern travellers.</p>
+        </div>
+
+        <div class="rooms-grid" id="roomsGrid">
+          <!-- Rooms are injected from config.js -->
+        </div>
+
+        <!-- Room Comparison Table -->
+        <div class="room-comparison reveal">
+          <h3 class="comparison-title">Compare Our Rooms</h3>
+          <div class="table-wrap">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th scope="col">Feature</th>
+                  <th scope="col">Standard</th>
+                  <th scope="col">Deluxe</th>
+                  <th scope="col">Executive</th>
+                  <th scope="col">Family</th>
+                  <th scope="col">Presidential</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Capacity</td>
+                  <td>2 Guests</td><td>2 Guests</td><td>3 Guests</td><td>4 Guests</td><td>4 Guests</td>
+                </tr>
+                <tr>
+                  <td>Size</td>
+                  <td>28 m²</td><td>35 m²</td><td>52 m²</td><td>68 m²</td><td>120 m²</td>
+                </tr>
+                <tr>
+                  <td>Free WiFi</td>
+                  <td><i class="fas fa-check" aria-hidden="true"></i></td>
+                  <td><i class="fas fa-check" aria-hidden="true"></i></td>
+                  <td><i class="fas fa-check" aria-hidden="true"></i></td>
+                  <td><i class="fas fa-check" aria-hidden="true"></i></td>
+                  <td><i class="fas fa-check" aria-hidden="true"></i></td>
+                </tr>
+                <tr>
+                  <td>Balcony</td>
+                  <td><i class="fas fa-times" aria-hidden="true"></i></td>
+                  <td><i class="fas fa-check" aria-hidden="true"></i></td>
+                  <td><i class="fas fa-check" aria-hidden="true"></i></td>
+                  <td><i class="fas fa-check" aria-hidden="true"></i></td>
+                  <td><i class="fas fa-check" aria-hidden="true"></i></td>
+                </tr>
+                <tr>
+                  <td>Living Area</td>
+                  <td><i class="fas fa-times" aria-hidden="true"></i></td>
+                  <td><i class="fas fa-times" aria-hidden="true"></i></td>
+                  <td><i class="fas fa-check" aria-hidden="true"></i></td>
+                  <td><i class="fas fa-check" aria-hidden="true"></i></td>
+                  <td><i class="fas fa-check" aria-hidden="true"></i></td>
+                </tr>
+                <tr>
+                  <td>Butler Service</td>
+                  <td><i class="fas fa-times" aria-hidden="true"></i></td>
+                  <td><i class="fas fa-times" aria-hidden="true"></i></td>
+                  <td><i class="fas fa-times" aria-hidden="true"></i></td>
+                  <td><i class="fas fa-times" aria-hidden="true"></i></td>
+                  <td><i class="fas fa-check" aria-hidden="true"></i></td>
+                </tr>
+                <tr>
+                  <td>Jacuzzi</td>
+                  <td><i class="fas fa-times" aria-hidden="true"></i></td>
+                  <td><i class="fas fa-times" aria-hidden="true"></i></td>
+                  <td><i class="fas fa-times" aria-hidden="true"></i></td>
+                  <td><i class="fas fa-times" aria-hidden="true"></i></td>
+                  <td><i class="fas fa-check" aria-hidden="true"></i></td>
+                </tr>
+                <tr class="price-row">
+                  <td>From / night</td>
+                  <td>Ksh 20,984</td><td>Ksh 28,500</td><td>Ksh 42,000</td><td>Ksh 55,000</td><td>Ksh 95,000</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dining -->
+    <section class="dining section" id="dining" aria-label="Dining experience">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">Culinary Experience</span>
+          <h2 class="section-title">Dining at <span class="text-gold">Sitatunga Restaurant</span></h2>
+          <p class="section-lead">From sunrise breakfast buffets to candlelit fine dinners, our culinary team celebrates the rich flavours of Kenya alongside international classics.</p>
+        </div>
+
+        <div class="dining-showcase">
+          <div class="dining-image reveal">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&q=80" alt="Sitatunga Restaurant interior at Sirikwa Hotel" loading="lazy" width="900" height="675" />
+            <div class="dining-image-badge">
+              <i class="fas fa-utensils" aria-hidden="true"></i>
+              <div>
+                <strong>Sitatunga Restaurant</strong>
+                <span>Open 6:30 AM – 10:30 PM</span>
+              </div>
+            </div>
+          </div>
+          <div class="dining-content reveal" data-delay="1">
+            <h3>A Taste of Kenya, Crafted with Care</h3>
+            <p>
+              Sitatunga Restaurant is the culinary heart of Sirikwa Hotel — a warm, contemporary space where local Kenyan delicacies meet international cuisine. Our chefs source fresh produce from Eldoret's highland farms, ensuring every plate bursts with the natural goodness of the Rift Valley.
+            </p>
+            <p>
+              Whether you are joining us for our lavish breakfast buffet, a relaxed business lunch, or a romantic dinner under soft golden lighting, every meal at Sitatunga is an experience to savour.
+            </p>
+
+            <div class="dining-menu-list">
+              <div class="dining-menu-item">
+                <i class="fas fa-mug-hot" aria-hidden="true"></i>
+                <div>
+                  <h4>Breakfast Buffet</h4>
+                  <p>Continental &amp; full English spread, fresh juices, pastries &amp; local specialities.</p>
+                </div>
+              </div>
+              <div class="dining-menu-item">
+                <i class="fas fa-drumstick-bite" aria-hidden="true"></i>
+                <div>
+                  <h4>Local Kenyan Delicacies</h4>
+                  <p>Nyama choma, ugali, sukuma wiki, mukimo &amp; traditional stews.</p>
+                </div>
+              </div>
+              <div class="dining-menu-item">
+                <i class="fas fa-globe-africa" aria-hidden="true"></i>
+                <div>
+                  <h4>International Cuisine</h4>
+                  <p>Italian, Indian, Asian &amp; continental favourites prepared à la carte.</p>
+                </div>
+              </div>
+              <div class="dining-menu-item">
+                <i class="fas fa-wine-glass-alt" aria-hidden="true"></i>
+                <div>
+                  <h4>Fine Dining Evenings</h4>
+                  <p>Curated tasting menus paired with wines from our cellar.</p>
+                </div>
+              </div>
+            </div>
+
+            <button class="btn btn-outline-gold" data-open-inquiry="dining">
+              <i class="fas fa-calendar" aria-hidden="true"></i> Reserve a Table
+            </button>
+          </div>
+        </div>
+
+        <div class="food-gallery reveal">
+          <div class="food-item"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&q=80" alt="Gourmet plate" loading="lazy" width="500" height="500" /></div>
+          <div class="food-item"><img src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d?w=500&q=80" alt="Grilled dish" loading="lazy" width="500" height="500" /></div>
+          <div class="food-item"><img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=500&q=80" alt="Burger dish" loading="lazy" width="500" height="500" /></div>
+          <div class="food-item"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500&q=80" alt="Pizza" loading="lazy" width="500" height="500" /></div>
+          <div class="food-item"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=500&q=80" alt="Healthy meal" loading="lazy" width="500" height="500" /></div>
+          <div class="food-item"><img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=500&q=80" alt="Dessert" loading="lazy" width="500" height="500" /></div>
+        </div>
+
+        <div class="chef-spotlight reveal">
+          <div class="chef-image">
+            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=600&q=80" alt="Executive Chef Daniel Kiptoo" loading="lazy" width="600" height="600" />
+          </div>
+          <div class="chef-content">
+            <span class="section-eyebrow">Chef Spotlight</span>
+            <h3>Chef Daniel Kiptoo</h3>
+            <span class="chef-role">Executive Chef, Sitatunga Restaurant</span>
+            <blockquote>
+              "Cooking is my way of telling the story of Eldoret — its farms, its rivers, its people. Every dish I plate carries a piece of the Rift Valley. At Sirikwa, we don't just feed our guests; we welcome them to our table as family."
+            </blockquote>
+            <div class="chef-signature">— Chef Daniel Kiptoo</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meetings & Conferences -->
+    <section class="conferences section section-dark" id="conferences" aria-label="Meetings and Conferences">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow light">Corporate &amp; Business</span>
+          <h2 class="section-title light">Meetings &amp; <span class="text-gold">Conferences</span></h2>
+          <p class="section-lead light">From intimate boardroom sessions to large-scale conferences, Sirikwa Hotel provides the space, technology and catering to make your event seamless.</p>
+        </div>
+
+        <div class="venues-grid" id="venuesGrid">
+          <!-- Venues injected from config.js -->
+        </div>
+
+        <div class="conf-booking reveal">
+          <div class="conf-booking-info">
+            <h3>Plan Your Next Event With Us</h3>
+            <p>Tell us about your event and our dedicated events team will prepare a tailored proposal within 24 hours.</p>
+            <ul class="conf-checklist">
+              <li><i class="fas fa-check-circle" aria-hidden="true"></i> Customised seating layouts</li>
+              <li><i class="fas fa-check-circle" aria-hidden="true"></i> State-of-the-art AV equipment</li>
+              <li><i class="fas fa-check-circle" aria-hidden="true"></i> Dedicated event coordinator</li>
+              <li><i class="fas fa-check-circle" aria-hidden="true"></i> Tea breaks, lunches &amp; gala dinners</li>
+              <li><i class="fas fa-check-circle" aria-hidden="true"></i> Accommodation packages for delegates</li>
+            </ul>
+          </div>
+          <form class="conf-form" id="conferenceForm" novalidate>
+            <h4>Conference Inquiry</h4>
+            <!-- Honeypot spam protection -->
+            <input type="text" name="company_website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <div class="form-row">
+              <div class="form-group">
+                <input type="text" name="orgName" placeholder="Organisation Name" required aria-required="true" />
+                <span class="form-error" data-for="orgName"></span>
+              </div>
+              <div class="form-group">
+                <input type="text" name="contactName" placeholder="Contact Person" required aria-required="true" />
+                <span class="form-error" data-for="contactName"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <input type="email" name="email" placeholder="Email Address" required aria-required="true" />
+                <span class="form-error" data-for="email"></span>
+              </div>
+              <div class="form-group">
+                <input type="tel" name="phone" placeholder="Phone Number" required aria-required="true" />
+                <span class="form-error" data-for="phone"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <input type="date" name="eventDate" required aria-required="true" />
+                <span class="form-error" data-for="eventDate"></span>
+              </div>
+              <div class="form-group">
+                <select name="venueType" required aria-required="true">
+                  <option value="">Select Venue</option>
+                  <option>Sirikwa Boardroom (20)</option>
+                  <option>Rift Valley Hall (300)</option>
+                  <option>Elgeyo Seminar Room (80)</option>
+                  <option>Kerio Training Suite (60)</option>
+                </select>
+                <span class="form-error" data-for="venueType"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <input type="number" name="delegates" placeholder="Number of Delegates" min="1" required aria-required="true" />
+                <span class="form-error" data-for="delegates"></span>
+              </div>
+              <div class="form-group">
+                <select name="eventType">
+                  <option value="">Event Type</option>
+                  <option>Conference</option><option>Seminar</option><option>Training</option>
+                  <option>Product Launch</option><option>AGM</option><option>Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <textarea name="message" rows="3" placeholder="Additional requirements (catering, AV, accommodation...)"></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold btn-block form-submit-btn">
+              <span class="btn-text">Submit Inquiry</span>
+              <span class="btn-loader" aria-hidden="true"><i class="fas fa-spinner fa-spin"></i></span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Weddings & Events -->
+    <section class="weddings section" id="weddings" aria-label="Weddings and Events">
+      <div class="parallax-bg" style="background-image:url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=1920&q=80');"></div>
+      <div class="parallax-overlay"></div>
+      <div class="container weddings-content">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow light">Celebrations &amp; Love</span>
+          <h2 class="section-title light">Weddings &amp; <span class="text-gold">Events</span></h2>
+          <p class="section-lead light">From garden ceremonies beneath the African sky to elegant ballroom receptions, Sirikwa Hotel turns your milestone moments into memories that last forever.</p>
+        </div>
+
+        <div class="wedding-packages" id="packagesGrid">
+          <!-- Packages injected from config.js -->
+        </div>
+
+        <div class="wedding-slider reveal">
+          <div class="slider-track" id="weddingSlider">
+            <div class="slide"><img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=900&q=80" alt="Wedding setup" loading="lazy" /></div>
+            <div class="slide"><img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=900&q=80" alt="Wedding reception" loading="lazy" /></div>
+            <div class="slide"><img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?w=900&q=80" alt="Garden wedding" loading="lazy" /></div>
+            <div class="slide"><img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=900&q=80" alt="Wedding dinner" loading="lazy" /></div>
+          </div>
+          <button class="slider-btn prev" id="wprev" aria-label="Previous slide"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+          <button class="slider-btn next" id="wnext" aria-label="Next slide"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+        </div>
+
+        <div class="event-inquiry reveal">
+          <h3>Plan Your Special Day</h3>
+          <p>Share your vision and our events team will craft a bespoke proposal for you.</p>
+          <form class="event-form" id="eventForm" novalidate>
+            <input type="text" name="company_website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <div class="form-row">
+              <div class="form-group">
+                <input type="text" name="name" placeholder="Full Name" required aria-required="true" />
+                <span class="form-error" data-for="name"></span>
+              </div>
+              <div class="form-group">
+                <input type="email" name="email" placeholder="Email Address" required aria-required="true" />
+                <span class="form-error" data-for="email"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <input type="tel" name="phone" placeholder="Phone Number" required aria-required="true" />
+                <span class="form-error" data-for="phone"></span>
+              </div>
+              <div class="form-group">
+                <select name="eventType" required aria-required="true">
+                  <option value="">Event Type</option>
+                  <option>Wedding Ceremony</option><option>Wedding Reception</option>
+                  <option>Corporate Gala</option><option>Birthday Party</option>
+                  <option>Anniversary</option><option>Other</option>
+                </select>
+                <span class="form-error" data-for="eventType"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <input type="date" name="eventDate" required aria-required="true" />
+                <span class="form-error" data-for="eventDate"></span>
+              </div>
+              <div class="form-group">
+                <input type="number" name="guests" placeholder="Number of Guests" min="1" required aria-required="true" />
+                <span class="form-error" data-for="guests"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <textarea name="message" rows="3" placeholder="Tell us about your dream event..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold btn-block form-submit-btn">
+              <span class="btn-text">Send Inquiry</span>
+              <span class="btn-loader" aria-hidden="true"><i class="fas fa-spinner fa-spin"></i></span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Facilities -->
+    <section class="facilities section section-cream" id="facilities" aria-label="Hotel facilities">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">Amenities</span>
+          <h2 class="section-title">Hotel <span class="text-gold">Facilities</span></h2>
+          <p class="section-lead">Every detail at Sirikwa Hotel is designed to make your stay effortless, comfortable and memorable.</p>
+        </div>
+
+        <div class="facilities-grid">
+          <div class="facility-card reveal"><div class="facility-icon" aria-hidden="true"><i class="fas fa-swimming-pool"></i></div><h3>Swimming Pool</h3><p>Outdoor heated pool with sun loungers and poolside cocktail service.</p></div>
+          <div class="facility-card reveal" data-delay="1"><div class="facility-icon" aria-hidden="true"><i class="fas fa-dumbbell"></i></div><h3>Fitness Centre</h3><p>24/7 gym with modern cardio, weights &amp; personal training on request.</p></div>
+          <div class="facility-card reveal" data-delay="2"><div class="facility-icon" aria-hidden="true"><i class="fas fa-spa"></i></div><h3>Sauna &amp; Spa</h3><p>Unwind in our sauna or book a therapeutic massage after a long day.</p></div>
+          <div class="facility-card reveal" data-delay="3"><div class="facility-icon" aria-hidden="true"><i class="fas fa-tree"></i></div><h3>Gardens</h3><p>Manicured tropical gardens — perfect for walks, photos &amp; ceremonies.</p></div>
+          <div class="facility-card reveal" data-delay="4"><div class="facility-icon" aria-hidden="true"><i class="fas fa-wifi"></i></div><h3>Free WiFi</h3><p>Complimentary high-speed fibre internet throughout the property.</p></div>
+          <div class="facility-card reveal" data-delay="5"><div class="facility-icon" aria-hidden="true"><i class="fas fa-parking"></i></div><h3>Secure Parking</h3><p>Ample, well-lit and security-monitored parking for all guests.</p></div>
+          <div class="facility-card reveal" data-delay="6"><div class="facility-icon" aria-hidden="true"><i class="fas fa-utensils"></i></div><h3>Restaurant</h3><p>Sitatunga Restaurant serving breakfast, lunch &amp; dinner daily.</p></div>
+          <div class="facility-card reveal" data-delay="7"><div class="facility-icon" aria-hidden="true"><i class="fas fa-glass-martini-alt"></i></div><h3>Bar &amp; Lounge</h3><p>Curated cocktails, premium spirits &amp; live weekend entertainment.</p></div>
+          <div class="facility-card reveal" data-delay="8"><div class="facility-icon" aria-hidden="true"><i class="fas fa-concierge-bell"></i></div><h3>24h Room Service</h3><p>Round-the-clock in-room dining with our full menu at your fingertips.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery section" id="gallery" aria-label="Photo gallery">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">Visual Journey</span>
+          <h2 class="section-title">Hotel <span class="text-gold">Gallery</span></h2>
+          <p class="section-lead">Take a visual tour through our rooms, dining spaces, gardens and event venues.</p>
+        </div>
+
+        <div class="gallery-filters reveal">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="rooms">Rooms</button>
+          <button class="filter-btn" data-filter="dining">Dining</button>
+          <button class="filter-btn" data-filter="pool">Pool</button>
+          <button class="filter-btn" data-filter="weddings">Weddings</button>
+          <button class="filter-btn" data-filter="conferences">Conferences</button>
+          <button class="filter-btn" data-filter="exterior">Exterior</button>
+        </div>
+
+        <div class="masonry-gallery" id="masonryGallery">
+          <div class="masonry-item" data-category="rooms"><img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&q=80" alt="Standard Room" loading="lazy" /><div class="masonry-overlay"><i class="fas fa-expand" aria-hidden="true"></i></div></div>
+          <div class="masonry-item" data-category="dining"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="Restaurant" loading="lazy" /><div class="masonry-overlay"><i class="fas fa-expand" aria-hidden="true"></i></div></div>
+          <div class="masonry-item" data-category="pool"><img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600&q=80" alt="Pool" loading="lazy" /><div class="masonry-overlay"><i class="fas fa-expand" aria-hidden="true"></i></div></div>
+          <div class="masonry-item" data-category="weddings"><img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=600&q=80" alt="Wedding" loading="lazy" /><div class="masonry-overlay"><i class="fas fa-expand" aria-hidden="true"></i></div></div>
+          <div class="masonry-item" data-category="conferences"><img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&q=80" alt="Conference" loading="lazy" /><div class="masonry-overlay"><i class="fas fa-expand" aria-hidden="true"></i></div></div>
+          <div class="masonry-item" data-category="exterior"><img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=600&q=80" alt="Hotel Exterior" loading="lazy" /><div class="masonry-overlay"><i class="fas fa-expand" aria-hidden="true"></i></div></div>
+          <div class="masonry-item" data-category="rooms"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=600&q=80" alt="Deluxe Room" loading="lazy" /><div class="masonry-overlay"><i class="fas fa-expand" aria-hidden="true"></i></div></div>
+          <div class="masonry-item" data-category="dining"><img src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d?w=600&q=80" alt="Grilled dish" loading="lazy" /><div class="masonry-overlay"><i class="fas fa-expand" aria-hidden="true"></i></div></div>
+          <div class="masonry-item" data-category="pool"><img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?w=600&q=80" alt="Poolside" loading="lazy" /><div class="masonry-overlay"><i class="fas fa-expand" aria-hidden="true"></i></div></div>
+          <div class="masonry-item" data-category="weddings"><img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=600&q=80" alt="Reception" loading="lazy" /><div class="masonry-overlay"><i class="fas fa-expand" aria-hidden="true"></i></div></div>
+          <div class="masonry-item" data-category="conferences"><img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?w=600&q=80" alt="Boardroom" loading="lazy" /><div class="masonry-overlay"><i class="fas fa-expand" aria-hidden="true"></i></div></div>
+          <div class="masonry-item" data-category="exterior"><img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=600&q=80" alt="Lobby" loading="lazy" /><div class="masonry-overlay"><i class="fas fa-expand" aria-hidden="true"></i></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section section-cream" id="testimonials" aria-label="Guest testimonials">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">Guest Stories</span>
+          <h2 class="section-title">What Our <span class="text-gold">Guests Say</span></h2>
+          <p class="section-lead">The true measure of our hospitality lies in the words of those who have stayed with us.</p>
+        </div>
+
+        <div class="testimonial-carousel reveal">
+          <div class="testimonial-track" id="testimonialTrack">
+            <div class="testimonial-card">
+              <div class="testimonial-stars" aria-label="5 out of 5 stars">★ ★ ★ ★ ★</div>
+              <p class="testimonial-text">"Sirikwa Hotel made our wedding day absolutely magical. The gardens were breathtaking, the staff attentive, and the food was beyond anything we imagined. Our guests are still talking about it months later!"</p>
+              <div class="testimonial-author">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Sarah K." loading="lazy" width="60" height="60" />
+                <div><strong>Sarah &amp; Brian Kiptoo</strong><span>Wedding · February 2025</span></div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-stars" aria-label="5 out of 5 stars">★ ★ ★ ★ ★</div>
+              <p class="testimonial-text">"I travel to Eldoret for business monthly and Sirikwa has become my second home. The Executive Suite is impeccable, WiFi is reliable, and the staff remember my preferences every single visit. Five stars without hesitation."</p>
+              <div class="testimonial-author">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="James M." loading="lazy" width="60" height="60" />
+                <div><strong>James Mwangi</strong><span>Business Traveller · March 2025</span></div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-stars" aria-label="5 out of 5 stars">★ ★ ★ ★ ★</div>
+              <p class="testimonial-text">"We hosted our company's annual conference at the Rift Valley Hall. The audio-visual setup was world-class, the catering was excellent, and the events team handled every detail professionally. Highly recommended for corporate events."</p>
+              <div class="testimonial-author">
+                <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=100&q=80" alt="Linda W." loading="lazy" width="60" height="60" />
+                <div><strong>Linda Wanjiru</strong><span>HR Director · January 2025</span></div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-stars" aria-label="5 out of 5 stars">★ ★ ★ ★ ★</div>
+              <p class="testimonial-text">"The breakfast buffet at Sitatunga Restaurant is the best I've had in Kenya. Fresh local fruit, perfectly cooked eggs, and the chef's mukimo is unforgettable. We will definitely be back."</p>
+              <div class="testimonial-author">
+                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="Mary A." loading="lazy" width="60" height="60" />
+                <div><strong>Mary Atieno</strong><span>Leisure Traveller · April 2025</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-controls">
+            <button class="t-btn" id="tPrev" aria-label="Previous testimonial"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+            <div class="testimonial-dots" id="testimonialDots" role="tablist"></div>
+            <button class="t-btn" id="tNext" aria-label="Next testimonial"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Awards & Certifications -->
+    <section class="awards section" id="awards" aria-label="Awards and certifications">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">Recognition</span>
+          <h2 class="section-title">Awards &amp; <span class="text-gold">Certifications</span></h2>
+          <p class="section-lead">Our commitment to excellence has been recognised by leading hospitality and tourism bodies across Kenya.</p>
+        </div>
+
+        <div class="awards-grid reveal">
+          <div class="award-card">
+            <div class="award-year">2024</div>
+            <h3>Best Hotel in Eldoret</h3>
+            <p>Kenya Hospitality Awards</p>
+            <i class="fas fa-trophy award-icon" aria-hidden="true"></i>
+          </div>
+          <div class="award-card">
+            <div class="award-year">2023</div>
+            <h3>Excellence in Conference Hospitality</h3>
+            <p>North Rift Tourism Board</p>
+            <i class="fas fa-award award-icon" aria-hidden="true"></i>
+          </div>
+          <div class="award-card">
+            <div class="award-year">2023</div>
+            <h3>Top Wedding Venue — Rift Valley</h3>
+            <p>Kenya Wedding Awards</p>
+            <i class="fas fa-ring award-icon" aria-hidden="true"></i>
+          </div>
+          <div class="award-card">
+            <div class="award-year">2022</div>
+            <h3>Certificate of Excellence</h3>
+            <p>TripAdvisor Travelers' Choice</p>
+            <i class="fas fa-star award-icon" aria-hidden="true"></i>
+          </div>
+        </div>
+
+        <div class="certifications-row reveal" data-delay="1">
+          <h3 class="cert-title">Licensed &amp; Certified By</h3>
+          <div class="cert-list">
+            <div class="cert-item">
+              <i class="fas fa-certificate" aria-hidden="true"></i>
+              <div>
+                <strong>Kenya Tourism Board Licensed</strong>
+                <span>KTB/LIC/2018/04472</span>
+              </div>
+            </div>
+            <div class="cert-item">
+              <i class="fas fa-certificate" aria-hidden="true"></i>
+              <div>
+                <strong>ISO 9001:2015 Quality Management</strong>
+                <span>ISO-QMS-2021</span>
+              </div>
+            </div>
+            <div class="cert-item">
+              <i class="fas fa-certificate" aria-hidden="true"></i>
+              <div>
+                <strong>HACCP Food Safety Certified</strong>
+                <span>HACCP-FS-2023</span>
+              </div>
+            </div>
+            <div class="cert-item">
+              <i class="fas fa-certificate" aria-hidden="true"></i>
+              <div>
+                <strong>Fire Safety Compliance Certificate</strong>
+                <span>FSC-2024-1182</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="partners-row reveal" data-delay="2">
+          <h3 class="cert-title">Our Partners</h3>
+          <div class="partners-list">
+            <span class="partner">Kenya Tourism Board</span>
+            <span class="partner">Kenya Association of Hotelkeepers</span>
+            <span class="partner">Uasin Gishu Tourism</span>
+            <span class="partner">Eldoret Chamber of Commerce</span>
+            <span class="partner">Skyward Express</span>
+            <span class="partner">Eldoret Express</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Safety & Hygiene -->
+    <section class="safety section section-cream" id="safety" aria-label="Safety and hygiene">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">Guest Wellbeing</span>
+          <h2 class="section-title">Safety &amp; <span class="text-gold">Hygiene</span></h2>
+          <p class="section-lead">Your safety is our highest priority. We maintain rigorous standards across every aspect of your stay.</p>
+        </div>
+
+        <div class="safety-grid">
+          <div class="safety-card reveal">
+            <div class="safety-icon" aria-hidden="true"><i class="fas fa-shield-alt"></i></div>
+            <h3>24/7 Security</h3>
+            <p>Trained security personnel and CCTV surveillance across all premises and entry points.</p>
+          </div>
+          <div class="safety-card reveal" data-delay="1">
+            <div class="safety-icon" aria-hidden="true"><i class="fas fa-pump-soap"></i></div>
+            <h3>Enhanced Hygiene</h3>
+            <p>Hospital-grade sanitation in all rooms and public spaces, with daily deep cleaning.</p>
+          </div>
+          <div class="safety-card reveal" data-delay="2">
+            <div class="safety-icon" aria-hidden="true"><i class="fas fa-fire-extinguisher"></i></div>
+            <h3>Fire Safety</h3>
+            <p>Fully compliant fire suppression systems, smoke detectors and clearly marked emergency exits.</p>
+          </div>
+          <div class="safety-card reveal" data-delay="3">
+            <div class="safety-icon" aria-hidden="true"><i class="fas fa-briefcase-medical"></i></div>
+            <h3>First Aid Ready</h3>
+            <p>On-site first aid responders and partnership with nearby Eldoret hospitals for emergencies.</p>
+          </div>
+          <div class="safety-card reveal" data-delay="4">
+            <div class="safety-icon" aria-hidden="true"><i class="fas fa-id-card"></i></div>
+            <h3>Guest Verification</h3>
+            <p>Secure check-in protocols protecting both guests and staff, with discreet identity checks.</p>
+          </div>
+          <div class="safety-card reveal" data-delay="5">
+            <div class="safety-icon" aria-hidden="true"><i class="fas fa-wifi"></i></div>
+            <h3>Secure WiFi</h3>
+            <p>Encrypted guest network with private VLAN isolation to protect your personal data.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location -->
+    <section class="location section" id="location" aria-label="Location and directions">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">Find Us</span>
+          <h2 class="section-title">Our <span class="text-gold">Location</span></h2>
+          <p class="section-lead">Conveniently located on Elgeyo Road in the heart of Eldoret, with easy access to business, transport and attractions.</p>
+        </div>
+
+        <div class="location-grid">
+          <div class="location-map reveal">
+            <iframe
+              src="https://www.google.com/maps?q=Sirikwa+Hotel+Eldoret&output=embed"
+              width="100%" height="100%" style="border:0;"
+              allowfullscreen="" loading="lazy"
+              title="Sirikwa Hotel location map"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+
+          <div class="location-info reveal" data-delay="1">
+            <div class="location-card">
+              <h3><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Address</h3>
+              <p>Sirikwa Hotel<br />Elgeyo Road<br />Eldoret, Uasin Gishu County, Kenya</p>
+              <p class="location-plus">Plus Code: <strong>G7CG+75 Eldoret</strong></p>
+            </div>
+            <div class="location-card">
+              <h3><i class="fas fa-plane" aria-hidden="true"></i> Nearby Airports</h3>
+              <ul class="location-list">
+                <li><span>Eldoret International Airport</span><strong>~ 16 km</strong></li>
+                <li><span>Kisumu International Airport</span><strong>~ 110 km</strong></li>
+              </ul>
+            </div>
+            <div class="location-card">
+              <h3><i class="fas fa-compass" aria-hidden="true"></i> Nearby Attractions</h3>
+              <ul class="location-list">
+                <li><span>Rift Valley Railways Eldoret</span><strong>5 min walk</strong></li>
+                <li><span>Eldoret Nature &amp; Culture Centre</span><strong>4 km</strong></li>
+                <li><span>Koromosho Falls</span><strong>18 km</strong></li>
+                <li><span>Moi University</span><strong>9 km</strong></li>
+              </ul>
+            </div>
+            <div class="location-card">
+              <h3><i class="fas fa-clock" aria-hidden="true"></i> Check-in / Check-out</h3>
+              <ul class="location-list">
+                <li><span>Check-in</span><strong>2:00 PM</strong></li>
+                <li><span>Check-out</span><strong>10:00 AM</strong></li>
+              </ul>
+            </div>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=Sirikwa+Hotel+Eldoret" target="_blank" rel="noopener" class="btn btn-gold btn-block">
+              <i class="fas fa-directions" aria-hidden="true"></i> Get Directions
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact section section-dark" id="contact" aria-label="Contact us">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow light">Get In Touch</span>
+          <h2 class="section-title light">Contact <span class="text-gold">Sirikwa Hotel</span></h2>
+          <p class="section-lead light">Our reservations team is available 24/7 to assist with bookings, enquiries and special requests.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true"><i class="fas fa-phone"></i></div>
+              <div><span>Call Us</span><a href="tel:+254728680000">+254 728 680 000</a></div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true"><i class="fas fa-envelope"></i></div>
+              <div><span>Email Us</span><a href="mailto:reservations@sirikwahotel.com">reservations@sirikwahotel.com</a></div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true"><i class="fas fa-map-marker-alt"></i></div>
+              <div><span>Visit Us</span><p>Elgeyo Road, Eldoret, Kenya</p></div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true"><i class="fas fa-clock"></i></div>
+              <div><span>Front Desk</span><p>Open 24 hours · 7 days a week</p></div>
+            </div>
+
+            <div class="contact-socials">
+              <h4>Follow Sirikwa Hotel</h4>
+              <div class="social-links">
+                <a href="https://facebook.com/sirikwahotel" aria-label="Facebook" target="_blank" rel="noopener"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                <a href="https://instagram.com/sirikwahotel" aria-label="Instagram" target="_blank" rel="noopener"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                <a href="https://twitter.com/sirikwahotel" aria-label="Twitter" target="_blank" rel="noopener"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+                <a href="https://linkedin.com/company/sirikwahotel" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+                <a href="https://youtube.com/@sirikwahotel" aria-label="YouTube" target="_blank" rel="noopener"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" data-delay="1" id="contactForm" novalidate>
+            <h3>Send Us a Message</h3>
+            <input type="text" name="company_website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <div class="form-row">
+              <div class="form-group">
+                <input type="text" name="name" placeholder="Your Name" required aria-required="true" />
+                <span class="form-error" data-for="name"></span>
+              </div>
+              <div class="form-group">
+                <input type="email" name="email" placeholder="Your Email" required aria-required="true" />
+                <span class="form-error" data-for="email"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <input type="tel" name="phone" placeholder="Phone Number" />
+                <span class="form-error" data-for="phone"></span>
+              </div>
+              <div class="form-group">
+                <select name="subject" required aria-required="true">
+                  <option value="">Subject</option>
+                  <option>Room Reservation</option><option>Restaurant Booking</option>
+                  <option>Conference Inquiry</option><option>Wedding &amp; Events</option>
+                  <option>General Enquiry</option>
+                </select>
+                <span class="form-error" data-for="subject"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <textarea name="message" rows="6" placeholder="Your message..." required aria-required="true"></textarea>
+              <span class="form-error" data-for="message"></span>
+            </div>
+            <button type="submit" class="btn btn-gold btn-block form-submit-btn">
+              <span class="btn-text"><i class="fas fa-paper-plane" aria-hidden="true"></i> Send Message</span>
+              <span class="btn-loader" aria-hidden="true"><i class="fas fa-spinner fa-spin"></i></span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-brand">
+          <a href="#home" class="logo">
+            <span class="logo-mark" aria-hidden="true"><i class="fas fa-mountain"></i></span>
+            <span class="logo-text"><span class="logo-name">SIRIKWA</span><span class="logo-tag">HOTEL · ELDORET</span></span>
+          </a>
+          <p>Experience timeless hospitality in the heart of Eldoret. Where modern African luxury meets warm Kenyan tradition.</p>
+          <div class="footer-rating">
+            <span class="footer-stars" aria-label="4.2 star rating">★ ★ ★ ★</span>
+            <span>4.2 · Great for visitors</span>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#rooms">Rooms &amp; Suites</a></li>
+            <li><a href="#dining">Dining</a></li>
+            <li><a href="#conferences">Conferences</a></li>
+            <li><a href="#weddings">Weddings</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Discover</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#facilities">Facilities</a></li>
+            <li><a href="#awards">Awards</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#location">Location</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="footer-contact">
+            <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Elgeyo Road, Eldoret, Kenya</li>
+            <li><i class="fas fa-phone" aria-hidden="true"></i> <a href="tel:+254728680000">+254 728 680 000</a></li>
+            <li><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:reservations@sirikwahotel.com">reservations@sirikwahotel.com</a></li>
+            <li><i class="fas fa-clock" aria-hidden="true"></i> Front Desk: 24/7</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Newsletter</h4>
+          <p>Subscribe for exclusive offers and updates from Sirikwa Hotel.</p>
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <input type="email" name="email" placeholder="Your email address" required aria-label="Email address" />
+            <button type="submit" aria-label="Subscribe"><i class="fas fa-paper-plane" aria-hidden="true"></i></button>
+          </form>
+          <div class="footer-socials">
+            <a href="https://facebook.com/sirikwahotel" aria-label="Facebook" target="_blank" rel="noopener"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="https://instagram.com/sirikwahotel" aria-label="Instagram" target="_blank" rel="noopener"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+            <a href="https://twitter.com/sirikwahotel" aria-label="Twitter" target="_blank" rel="noopener"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+            <a href="https://linkedin.com/company/sirikwahotel" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2025</span> Sirikwa Hotel Ltd. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+          <a href="#">Cancellation Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/254728680000?text=Hello%20Sirikwa%20Hotel,%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat with us on WhatsApp">
+    <i class="fab fa-whatsapp" aria-hidden="true"></i>
+  </a>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="alert" aria-live="polite"></div>
+
+  <!-- Multi-step Booking Modal -->
+  <div class="booking-modal" id="bookingModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+    <div class="booking-modal-backdrop" data-close-booking></div>
+    <div class="booking-modal-content">
+      <button class="booking-modal-close" data-close-booking aria-label="Close booking form"><i class="fas fa-times" aria-hidden="true"></i></button>
+
+      <div class="booking-modal-header">
+        <span class="section-eyebrow center-text">Reservation</span>
+        <h2 id="bookingModalTitle">Book Your Stay</h2>
+        <p>Complete your reservation in 3 simple steps.</p>
+      </div>
+
+      <div class="booking-steps">
+        <div class="booking-step active" data-step="1"><span>1</span> Dates &amp; Room</div>
+        <div class="booking-step" data-step="2"><span>2</span> Guest Details</div>
+        <div class="booking-step" data-step="3"><span>3</span> Confirmation</div>
+      </div>
+
+      <form class="booking-modal-form" id="modalBookingForm" novalidate>
+        <!-- Honeypot -->
+        <input type="text" name="company_website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+        <!-- Step 1 -->
+        <div class="step-pane active" data-pane="1">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="m_checkIn">Check-in Date</label>
+              <input type="date" id="m_checkIn" name="checkIn" required />
+              <span class="form-error" data-for="checkIn"></span>
+            </div>
+            <div class="form-group">
+              <label for="m_checkOut">Check-out Date</label>
+              <input type="date" id="m_checkOut" name="checkOut" required />
+              <span class="form-error" data-for="checkOut"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="m_guests">Number of Guests</label>
+              <select id="m_guests" name="guests">
+                <option>1 Guest</option>
+                <option selected>2 Guests</option>
+                <option>3 Guests</option>
+                <option>4 Guests</option>
+                <option>5+ Guests</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="m_roomType">Room Type</label>
+              <select id="m_roomType" name="roomType" required>
+                <option value="">Select Room</option>
+                <option value="standard">Standard Room — Ksh 20,984</option>
+                <option value="deluxe">Deluxe Room — Ksh 28,500</option>
+                <option value="executive">Executive Suite — Ksh 42,000</option>
+                <option value="family">Family Suite — Ksh 55,000</option>
+                <option value="presidential">Presidential Suite — Ksh 95,000</option>
+              </select>
+              <span class="form-error" data-for="roomType"></span>
+            </div>
+          </div>
+          <div class="booking-summary" id="bookingSummary"></div>
+          <div class="step-actions">
+            <button type="button" class="btn btn-gold btn-block" data-next="2">Continue</button>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="step-pane" data-pane="2">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="m_name">Full Name</label>
+              <input type="text" id="m_name" name="name" required />
+              <span class="form-error" data-for="name"></span>
+            </div>
+            <div class="form-group">
+              <label for="m_email">Email Address</label>
+              <input type="email" id="m_email" name="email" required />
+              <span class="form-error" data-for="email"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="m_phone">Phone Number</label>
+              <input type="tel" id="m_phone" name="phone" required />
+              <span class="form-error" data-for="phone"></span>
+            </div>
+            <div class="form-group">
+              <label for="m_country">Country</label>
+              <input type="text" id="m_country" name="country" value="Kenya" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="m_requests">Special Requests</label>
+            <textarea id="m_requests" name="requests" rows="3" placeholder="Airport transfer, dietary needs, early check-in, anniversary surprise..."></textarea>
+          </div>
+          <div class="step-actions two-col">
+            <button type="button" class="btn btn-outline-gold" data-prev="1">Back</button>
+            <button type="button" class="btn btn-gold" data-next="3">Review Booking</button>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="step-pane" data-pane="3">
+          <div class="review-block" id="reviewBlock"></div>
+          <div class="step-actions two-col">
+            <button type="button" class="btn btn-outline-gold" data-prev="2">Back</button>
+            <button type="submit" class="btn btn-gold form-submit-btn">
+              <span class="btn-text"><i class="fas fa-check" aria-hidden="true"></i> Confirm Reservation</span>
+              <span class="btn-loader" aria-hidden="true"><i class="fas fa-spinner fa-spin"></i></span>
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Virtual Tour Modal -->
+  <div class="tour-modal" id="tourModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="tour-modal-content">
+      <button class="tour-close" id="tourClose" aria-label="Close tour"><i class="fas fa-times" aria-hidden="true"></i></button>
+      <div class="tour-body">
+        <img id="tourImage" src="" alt="Virtual tour" />
+        <div class="tour-info">
+          <h3 id="tourTitle"></h3>
+          <p>Drag to look around · 360° virtual tour</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main script -->
+  <script src="script.js" defer></script>
+</body>
+</html>
